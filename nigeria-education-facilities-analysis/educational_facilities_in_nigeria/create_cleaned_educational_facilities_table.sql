@@ -1,0 +1,4 @@
+create table 
+educational_facilities_nigeria_cleaned as 
+select distinct *
+from educational_facilities_in_nigeria
