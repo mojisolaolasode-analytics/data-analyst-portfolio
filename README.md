@@ -1,50 +1,47 @@
 # Mojisola Olasode | Data Analyst Portfolio
 
-## About Me
+Welcome to my Data Analyst Portfolio
 
-I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support informed decision-making.
+I am an aspiring Data Analyst passionate about using data to uncover insights, solve problems, and support informed decision-making.
 
-I work with SQL and Power BI to clean, analyse, and visualise data, turning complex information into clear and useful findings.
+This portfolio showcases my practical projects using SQL and Power BI, covering data cleaning, exploration, analysis, and visualisation.
 
-## Skills
+## My Projects
 
-- SQL (MySQL)
+### 1. Nigeria Healthcare Data Analysis
+- Explored and cleaned Nigerian healthcare data.
+- Used SQL for data cleaning and analysis.
+- Built an interactive Power BI dashboard.
+
+### 2. Nigeria Education Facilities Analysis
+- Analysed education facility data across Nigeria.
+- Performed data cleaning and validation using SQL.
+- Developed a Power BI dashboard to explore education facilities.
+
+### 3. Crude Oil Production Analysis
+- Analysed crude oil production trends across countries.
+- Explored production patterns over time.
+- Created a Power BI dashboard for visual insights.
+
+### 4. India Sales Performance Analysis
+- Analysed customer, product, and sales data.
+- Used SQL to investigate sales performance.
+- Developed an interactive Power BI dashboard.
+
+## Tools & Skills
+
+- SQL
+- MySQL
 - Power BI
 - Data Cleaning
-- Data Analysis
+- Exploratory Data Analysis (EDA)
 - Data Visualisation
 - Dashboard Development
 
-## Featured Projects
+## About Me
 
-### 1. Nigeria Healthcare Data Analysis
+I am continuously developing my analytical and technical skills through hands-on projects and practical learning.
 
-Analysed healthcare facility data in Nigeria using MySQL and Power BI.
+I am open to opportunities where I can apply my skills, learn, and grow as a Data Analyst.
 
-[View Project](nigeria-healthcare-data-analysis/)
-
-### 2. Nigeria Education Facilities Analysis
-
-Explored educational facilities, school infrastructure, management types, and sanitation across Nigeria.
-
-[View Project](nigeria-education-facilities-analysis/)
-
-### 3. Crude Oil Production Analysis
-
-Explored historical crude oil production trends across 142 locations from 1960 to 2017.
-
-[View Project](crude-oil-production-analysis/)
-
-### 4. India Sales Performance Analysis
-
-Analysed customer, product, and sales data to explore business performance, purchasing behaviour, and payment preferences.
-
-[View Project](india-sales-performance-analysis/)
-
-## Tools
-
-MySQL | Power BI | ChatGPT
-
-## Contact
-
-GitHub: [mojisolaolasode-analytics](https://github.com/mojisolaolasode-analytics)
+**Thank you for visiting my portfolio**
