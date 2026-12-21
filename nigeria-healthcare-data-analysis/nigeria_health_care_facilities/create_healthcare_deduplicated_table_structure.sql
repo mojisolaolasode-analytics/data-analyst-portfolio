@@ -1,0 +1,2 @@
+CREATE TABLE nigeria_data_cleaning_deduplicated
+LIKE nigeria_data_cleaning_import;

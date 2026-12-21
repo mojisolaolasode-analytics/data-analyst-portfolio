@@ -1,0 +1,3 @@
+CREATE TABLE nigeria_data_cleaning_deduplicated AS
+SELECT DISTINCT *
+FROM data_cleaning_project.nigeria_data_cleaning_import;

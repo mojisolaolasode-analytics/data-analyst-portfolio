@@ -1,0 +1,3 @@
+CREATE TABLE nigeria_data_cleaning_backup AS
+SELECT *
+FROM data_cleaning_project.nigeria_data_cleaning_import;

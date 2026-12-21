@@ -1,0 +1,3 @@
+INSERT INTO nigeria_data_cleaning_deduplicated
+SELECT DISTINCT *
+FROM nigeria_data_cleaning_import;
