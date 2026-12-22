@@ -17,3 +17,4 @@ Explore sanitation and infrastructure indicators.
 
 Dashboard
 Dashboard screenshots and key findings will be added here.
+[Nigeria Education Dashboard](nigeria-education-dashboard.png.jpg)
