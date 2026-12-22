@@ -15,3 +15,7 @@ Project Objectives
 
 Dashboard
 Power Bi dashborard screenshots and project findings will be added here.
+
+## Dashboard Screenshot
+
+[Nigeria Healthcare Dashboard](nigeria-healthcare-dashboard.png)
