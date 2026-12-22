@@ -19,3 +19,6 @@ The dataset contains crude oil production records covering 142 locations from 19
 
 Dashboard
 Dashboard screenshots and key findings will be added here.
+## Dashboard Screenshot
+
+![Crude Oil Production Dashboard](crude-oil-production-dashboard.png.jpg)
