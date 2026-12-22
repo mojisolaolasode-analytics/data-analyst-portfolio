@@ -20,3 +20,4 @@ the project uses three datasets: customers, products, and sales.
 
 DASHBOARD
 Dashboard screenshots and key findings will be added here.
+![India Sales Dashboard](india-sales-dashboard.png.jpg)
